@@ -1,0 +1,4 @@
+[
+ { "user": "admin",  "pin": "Tsg@2026", "name": "Quản lý Thành", "role": "admin" },
+ { "user": "taixe",  "pin": "tnt2026",  "name": "Tài xế",        "role": "driver", "searchByName": true }
+]
